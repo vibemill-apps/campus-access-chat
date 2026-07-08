@@ -21,3 +21,4 @@ export const SUGGESTED_PROMPTS: string[] = [
   "How do I request accommodations?",
 ];
 // good enough
+// recheck this
