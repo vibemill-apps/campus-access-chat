@@ -20,3 +20,4 @@ export const SUGGESTED_PROMPTS: string[] = [
   "What dining halls have gluten-free options?",
   "How do I request accommodations?",
 ];
+// good enough
